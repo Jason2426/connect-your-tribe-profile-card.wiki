@@ -4,9 +4,15 @@
 > Lees hier alles over de analyseerfase.
 
 ## [Ontwerpen 🎨 ](https://github.com/Jason2426/connect-your-tribe-profile-card/wiki/Ontwerpen)
+> Lees hier alles over de ontwerpfase.
 
 ## [Bouwen 🏗️ ](https://github.com/Jason2426/connect-your-tribe-profile-card/wiki/Bouwen)
-
-## [Testen 🧪 ](https://github.com/Jason2426/connect-your-tribe-profile-card/wiki/Testen)
+> Lees hier alles over de bouwfase.
 
 ## [Integreren 🍵 ](https://github.com/Jason2426/connect-your-tribe-profile-card/wiki/Integreren)
+> ??? Live link
+
+## [Testen 🧪 ](https://github.com/Jason2426/connect-your-tribe-profile-card/wiki/Testen)
+> Lees hier alles over de uitgevoerde testen.
+
+## Reflectie?
