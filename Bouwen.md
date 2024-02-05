@@ -64,4 +64,19 @@ Als tweede heb ik mijn HTML opgesplitst in drie verschillende ejs files.
 </html>
 ```
 
+## Data ophalen met REST API
+
+```js
+// Haal data op uit de FDND API, ga pas verder als de data gedownload is
+const data = await fetchJson('https://fdnd.directus.app/items/person/42')
+```
+De opgehaalde data weergeven op het visitekaartje. 
+```js
+      <h1 class="name"> <%= data.name %> <%=data.surname %></h1>
+        <span><%= data.custom.age %></span>
+      <time class="time"><%= data.custom.birthday %></time>
+```
+
+
+
 
