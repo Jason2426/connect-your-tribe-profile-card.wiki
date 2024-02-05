@@ -74,7 +74,34 @@ De opgehaalde data weergeven op het visitekaartje.
 ```js
       <h1 class="name"> <%= data.name %> <%=data.surname %></h1>
         <span><%= data.custom.age %></span>
-      <time class="time"><%= data.custom.birthday %></time>
+```
+
+## Custom JSON
+Van Cyd heb ik geleerd dat je ook custom Json kunt toevoegen voor de gegevens die nog niet bestaan in de API 
+
+> Stap 1 Geldige JSON opslaan in de data / custom array.
+<img width="768" alt="Screenshot 2024-02-05 at 16 01 56" src="https://github.com/Jason2426/connect-your-tribe-profile-card/assets/143999883/52f604b5-3e9e-4391-94dc-c868880cb8ac">
+
+> Stap 2 De data ophalen en op het scherm zetten. 
+```js 
+<span><%= data.custom.age %></span>
+<time class="time"><%= data.custom.birthday %></time>
+```
+> Stap 3 strings [Parsen](https://developer.mozilla.org/en-US/docs/Glossary/Parse) (Optioneel) 
+```js 
+
+// Maak een GET route voor de index
+app.get('/', function (request, response) {
+  try {
+    data.data.custom = JSON.parse(data.data.custom)
+  } catch (error) {
+    console.log('Er ging iets mis met de data...')
+  }
+  console.log(data); // uncomment om de opgehaalde data te checken
+  // Render index.ejs uit de views map en geef uit FDND API opgehaalde data mee
+  response.render('index', data);
+})
+
 ```
 
 
