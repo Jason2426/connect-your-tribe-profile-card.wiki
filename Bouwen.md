@@ -76,7 +76,7 @@ De opgehaalde data weergeven op het visitekaartje.
         <span><%= data.custom.age %></span>
 ```
 
-## Custom JSON
+## Custom JSON toevoegen
 Van Cyd heb ik geleerd dat je ook custom Json kunt toevoegen voor de gegevens die nog niet bestaan in de API 
 
 > Stap 1 Geldige JSON opslaan in de data array / custom.
