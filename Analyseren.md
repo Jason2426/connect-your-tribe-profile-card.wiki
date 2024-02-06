@@ -6,7 +6,7 @@
 
 * [x] Bronnen in leertaak doornemen
 
-Gelukkig heb ik al eerder wat kennis gedaan over het werken met de terminal in VScode tijdens mijn vooropleiding dus dit was niet iets heel nieuws. Wel heb ik nog moeite met het begrijpen van de node JS syntax maar dit zal ik vast beter gaan begrijpen tijdens dat ik er mee werk dus maak ik me er geen zorgen om 😄. 
+Gelukkig heb ik al eerder wat kennis gedaan over het werken met de terminal in VScode tijdens mijn vooropleiding dus dit was niet iets heel nieuws. Wel heb ik nog moeite met het begrijpen van de node JS syntax maar dit zal ik vast beter gaan begrijpen tijdens dat ik er mee werk dus maak ik me er geen zorgen om. 
 
 
 
