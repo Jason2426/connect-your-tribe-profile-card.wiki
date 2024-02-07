@@ -1,6 +1,6 @@
 > In de bouwfase zet je jouw eerdere visiekaartje over naar Node.
 
-### Het oude visitekaartje overzetten naar Node
+# Het oude visitekaartje overzetten naar Node
 
 Allereerst heb ik mijn CSS overgezet en in een mapje geplaatst genaamd 'styles' in de /public map. Daarnaast heb ik ook een images folder gemaakt in de /public map voor de foto's die ik heb gebruikt voor het vorige ontwerp. 
 
@@ -103,7 +103,11 @@ app.get('/', function (request, response) {
 })
 
 ```
+# Het bouwen van het nieuwe visitekaartje 
 
+### Mobile first 
+
+Voor het bouwen van mijn nieuwe visitekaartje ga ik weer mobile first beginnen want dit vind ik een fijne manier van werken en ik zie de voordelen er nu ook elke keer in. 
 
 
 
