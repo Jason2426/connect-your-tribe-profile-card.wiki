@@ -117,7 +117,32 @@ Voor het nieuwe visitekaartje wilde ik mezelf graag een beetje uitdagen door **f
 
 Voor het bouwen van mijn nieuwe visitekaartje ga ik weer mobile first beginnen want dit vind ik een fijne manier van werken en ik zie de voordelen er nu ook elke keer van in. Met de mobile first techniek focus je eerst op wat echt op het scherm zou moeten komen te staan vanwege de ruimte. 
 
-Zoals altijd ben ik begonnen met het schrijven van alle HTML elementen, dit maakt het uiteindelijk makkelijker om te beginnen met het stylen van de site. Het mobile first maken van het visitekaartje ging zoals de vorige keer erg soepel en snel.
+Zoals altijd ben ik begonnen met het schrijven van [Alle HTML elementen](https://github.com/Jason2426/connect-your-tribe-profile-card/blob/main/views/index.ejs), dit maakt het uiteindelijk makkelijker om te beginnen met het stylen van de site. Het mobile first maken van het visitekaartje ging zoals de vorige keer erg soepel en snel. Alle HTMl sections heb ik geschreven in de ```index.ejs``` file. 
 
+Voor de mobiele versie heb ik **flexbox** gebruikt en voor de wat grotere schermen **grid**. Ik had en heb nog steeds een klein beetje moeite met het gebruiken van grid layouts maar ik snap het principe nu wel veel beter. Na de mobiele versie af te hebben gemaakt ben ik bezig geweest met de desktop versie want het wilde mij niet lukken om voor kleinere schermen de layout voor elkaar te krijgen dus ben ik verder gegaan met het desktop scherm. 
+
+```css
+
+.aboutme {
+        margin: 4em 10em 5em 10em;
+        height: 100dvh;
+        display: grid;
+        grid-template-columns: auto 33% 33%;
+        grid-template-rows: 17.5% 30% 17.5% 17.5%;
+
+        grid-template-areas:
+            "img socials oneliner"
+            "img hobbys onething"
+            "name quote quote"
+            "birthday quote quote"
+        ;
+    }
+
+```
+
+Dit is de grid css voor de desktop versie en het werkt gelukkig ook maar veel elementen staan toch niet goed als ik het scherm wat groter of kleiner maakte in de browser inspector, de oorzaak hiervan weet ik helaas niet.
+
+
+[](https://blog.stackademic.com/exploring-css-units-unleashing-the-power-of-dvh-over-vh-1ff61b9c87ae)
 
 
