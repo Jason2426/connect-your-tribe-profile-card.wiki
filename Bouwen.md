@@ -144,7 +144,7 @@ Voor de mobiele versie heb ik **flexbox** gebruikt en voor de wat grotere scherm
 
 Dit is de grid css voor de desktop versie en het werkt gelukkig ook maar veel elementen staan toch niet goed als ik het scherm wat groter of kleiner maakte in de browser inspector, de oorzaak hiervan weet ik helaas niet. 
 
-## Animations 
+## Animations 🤖 
 
 Omdat ik tijdens mijn vorig project kennis heb gemaakt met CSS animations dacht ik dat het leuk zou zijn om hier meer mee te experimenteren tijdens dit project maar toch wilde ik het simpel houden. Ik zat bijvoorbeeld te denken aan scroll driven animaties voor de bento layout maar dat is misschien een stapje te ver. Wel heb ik twee leuke tekst animaties kunnen toe maken aan de hand van deze tutorial [CSS Gradient Text Animation](https://www.youtube.com/shorts/HUkZxON7t1I), zie CSS hieronder. 
 
