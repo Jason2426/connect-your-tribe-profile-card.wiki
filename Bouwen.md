@@ -1,4 +1,10 @@
+# Building,,,
+
 > In de bouwfase zet je jouw eerdere visiekaartje over naar Node.
+
+* [Oude visitekaart overzetten naar Node ](https://github.com/Jason2426/connect-your-tribe-profile-card/wiki/Bouwen/_edit#het-oude-visitekaartje-overzetten-naar-node)
+
+* [Het bouwen van het nieuwe ontwerp 🆕 🆕 🆕 ](https://github.com/Jason2426/connect-your-tribe-profile-card/wiki/Bouwen/_edit#het-bouwen-van-het-nieuwe-visitekaartje---)
 
 # Het oude visitekaartje overzetten naar Node
 
@@ -103,11 +109,15 @@ app.get('/', function (request, response) {
 })
 
 ```
-# Het bouwen van het nieuwe visitekaartje 
+# Het bouwen van het nieuwe visitekaartje 🆕 🆕 🆕 
 
-### Mobile first 
+Voor het nieuwe visitekaartje wilde ik mezelf graag een beetje uitdagen door **flexbox** en **grid** te gebruiken, iets wat ik voorheen nog niet eerder heb gedaan en mij dus een goede uitdaging leek voor het ontwerp wat ik heb gemaakt. Daarnaast wil ik ook wat leuke animaties aan de teksten toevoegen anders ziet het er in mijn ogen te simpel uit, tijdens het vorige project heb ik een beetje kennis kunnen maken met CSS animations dus dit zal ik proberen toe te passen hier en daar.
 
-Voor het bouwen van mijn nieuwe visitekaartje ga ik weer mobile first beginnen want dit vind ik een fijne manier van werken en ik zie de voordelen er nu ook elke keer in. 
+## Mobile first 📱 
+
+Voor het bouwen van mijn nieuwe visitekaartje ga ik weer mobile first beginnen want dit vind ik een fijne manier van werken en ik zie de voordelen er nu ook elke keer van in. Met de mobile first techniek focus je eerst op wat echt op het scherm zou moeten komen te staan vanwege de ruimte. 
+
+Zoals altijd ben ik begonnen met het schrijven van alle HTML elementen, dit maakt het uiteindelijk makkelijker om te beginnen met het stylen van de site. Het mobile first maken van het visitekaartje ging zoals de vorige keer erg soepel en snel.
 
 
 
