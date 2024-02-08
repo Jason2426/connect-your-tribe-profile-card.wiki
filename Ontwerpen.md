@@ -1,6 +1,6 @@
 ## Nieuw ontwerp visitekaart 🎫 
 
-Ik wil graag mijn nieuwe visitekaart maken in de vorm van een Bento Box 🍱, waarom? ik vind dit er compact en mooi uitzien. Daarnaast is er mooi plaats voor alle informatie die ik er uiteindelijk in wil gaan zetten en zijn er veel opties voor leuke animaties 📽️.  
+Ik wil graag mijn nieuwe visitekaart maken in de vorm van een Bento Box 🍱, waarom? ik vind dit er compact en mooi uitzien. Daarnaast is er mooi plaats voor alle informatie die ik er uiteindelijk in wil gaan zetten en zijn er veel opties voor leuke animaties 📽️. Het visitekaartje is voor nu nog redelijk simpel geschetst maar ik zal proberen om wat animations met keyframes toe te voegen hier en daar.
 
 ## Schetsen 📝 
 > Idee schets
