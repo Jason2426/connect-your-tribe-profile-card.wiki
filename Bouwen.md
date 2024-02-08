@@ -6,6 +6,8 @@
 
 * [Het bouwen van het nieuwe ontwerp 🆕 🆕 🆕 ](https://github.com/Jason2426/connect-your-tribe-profile-card/wiki/Bouwen/_edit#het-bouwen-van-het-nieuwe-visitekaartje---)
 
+* [Bronnen 🔗 ](https://github.com/Jason2426/connect-your-tribe-profile-card/wiki/Bouwen/_edit#bronnen-)
+
 # Het oude visitekaartje overzetten naar Node
 
 Allereerst heb ik mijn CSS overgezet en in een mapje geplaatst genaamd 'styles' in de /public map. Daarnaast heb ik ook een images folder gemaakt in de /public map voor de foto's die ik heb gebruikt voor het vorige ontwerp. 
@@ -140,9 +142,50 @@ Voor de mobiele versie heb ik **flexbox** gebruikt en voor de wat grotere scherm
 
 ```
 
-Dit is de grid css voor de desktop versie en het werkt gelukkig ook maar veel elementen staan toch niet goed als ik het scherm wat groter of kleiner maakte in de browser inspector, de oorzaak hiervan weet ik helaas niet.
+Dit is de grid css voor de desktop versie en het werkt gelukkig ook maar veel elementen staan toch niet goed als ik het scherm wat groter of kleiner maakte in de browser inspector, de oorzaak hiervan weet ik helaas niet. 
 
+## Animations 
 
-[](https://blog.stackademic.com/exploring-css-units-unleashing-the-power-of-dvh-over-vh-1ff61b9c87ae)
+Omdat ik tijdens mijn vorig project kennis heb gemaakt met CSS animations dacht ik dat het leuk zou zijn om hier meer mee te experimenteren tijdens dit project maar toch wilde ik het simpel houden. Ik zat bijvoorbeeld te denken aan scroll driven animaties voor de bento layout maar dat is misschien een stapje te ver. Wel heb ik twee leuke tekst animaties kunnen toe maken aan de hand van deze tutorial [CSS Gradient Text Animation](https://www.youtube.com/shorts/HUkZxON7t1I), zie CSS hieronder. 
+
+```css
+.oneliner-text {
+    background: linear-gradient(45deg,
+            #274fbd,
+            #01d8fd,
+            #14dfea,
+            #3fc12a,
+            #f9ac07,
+            #5406d9,
+            #e912a3,
+            #7a3bca,
+            #f9ac07,
+            #7a3bca);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradient 15s ease infinite;
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0 50%;
+    }
+}
+```
+
+ 
+
+## Bronnen 🔗 
+
+[Why use DVH over VH](https://blog.stackademic.com/exploring-css-units-unleashing-the-power-of-dvh-over-vh-1ff61b9c87ae)
 
 
