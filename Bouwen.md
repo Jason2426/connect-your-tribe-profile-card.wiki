@@ -208,7 +208,7 @@ Naast de animaties heb ik ook een techniek herhaald uit mijn vorige project gena
 
 * [Grid Areas](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas)
 
-* [CSS Scroll Snap]([CSS Scroll Snap](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll_snap))
+* [CSS Scroll Snap](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll_snap))
 
 * [Why use DVH over VH](https://blog.stackademic.com/exploring-css-units-unleashing-the-power-of-dvh-over-vh-1ff61b9c87ae)
 
