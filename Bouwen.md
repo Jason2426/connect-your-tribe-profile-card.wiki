@@ -182,10 +182,33 @@ Omdat ik tijdens mijn vorig project kennis heb gemaakt met CSS animations dacht 
 }
 ```
 
+## Image Carousel
+Naast de animaties heb ik ook een techniek herhaald uit mijn vorige project genaamd Scroll Snapping. 
+
+```css
+
+.img-carousel {
+    margin: var(--secondary-spacing) var(--secondary-spacing) 0em var(--secondary-spacing);
+    padding-left: 0.75em;
+    /* so the first img centers */
+    display: flex;
+    gap: 50px;
+    /* Spacing between cards */
+    overflow: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scroll-padding: 0 20px;
+}
+
+```
+
  
 
 ## Bronnen 🔗 
 
-[Why use DVH over VH](https://blog.stackademic.com/exploring-css-units-unleashing-the-power-of-dvh-over-vh-1ff61b9c87ae)
+* [Grid Areas](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas)
+
+* [Why use DVH over VH](https://blog.stackademic.com/exploring-css-units-unleashing-the-power-of-dvh-over-vh-1ff61b9c87ae)
+
 
 
