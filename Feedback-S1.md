@@ -92,7 +92,11 @@ Custom JSON voor het ophalen van een github link van Lemuel
 
 ***
 
-
 <img width="1157" alt="Screenshot 2024-02-09 at 17 12 14" src="https://github.com/Jason2426/connect-your-tribe-profile-card/assets/143999883/250e0833-764d-4a79-84ae-3b9b84458dfb">
+
+***
+
+
+
 
 
