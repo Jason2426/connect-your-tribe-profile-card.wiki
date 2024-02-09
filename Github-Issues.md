@@ -15,6 +15,10 @@
 
 ### Lemuel
 
+* [Sections ipv Divs](https://github.com/lemuelmgsn/connect-your-tribe-profile-card/issues/5)
+
+* [Top : Inspringen HTML](https://github.com/lemuelmgsn/connect-your-tribe-profile-card/issues/6)
+
 
 
 
