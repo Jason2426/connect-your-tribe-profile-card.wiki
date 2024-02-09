@@ -85,6 +85,11 @@ let card=document.querySelector(".card"),theme;function handleMouse(e){theme=the
 
 ```
 
+Custom JSON voor het ophalen van een github link
+```js
+<li><a href="https://github.com/KaanKalmi"> <%= data.github_handle %> </a></li>
+```
+
 ***
 
 
