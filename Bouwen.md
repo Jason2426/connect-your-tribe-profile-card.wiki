@@ -183,7 +183,7 @@ Omdat ik tijdens mijn vorig project kennis heb gemaakt met CSS animations dacht 
 ```
 
 ## Image Carousel
-Naast de animaties heb ik ook een techniek herhaald uit mijn vorige project genaamd Scroll Snapping. 
+Naast de animaties heb ik ook een techniek herhaald uit mijn vorige project genaamd Scroll Snapping voor mijn foto carousel. Ook had ik een carousel indicator willen toevoegen met Javascript of scroll driven animations (Hopelijk de volgende keer).
 
 ```css
 
