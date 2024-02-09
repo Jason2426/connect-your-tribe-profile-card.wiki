@@ -61,7 +61,7 @@ Prima tempo ook, ga zo door!
 
 ***
 
-### Wat ik met de feedback zal doen (2.4.3)📈 
+# Wat ik met de feedback zal doen (2.4.3)📈 
 
 In het aankomende semester zal ik gaan kijken hoe ik mijn iteratieve werkwijze duidelijk kan documenteren in mijn Wiki en eventueel het nog duidelijker maken van de rest van mijn documentatie. Daarnaast als ik weer een grid layout ga maken zo min mogelijk of eigenlijk geen vaste waardes geven aan elementen zodat alles in de browser zich dynamisch aanpast en ik niet oneindig breakpoints hoef toe te voegen. Het geven van vaste waardes aan elementen zou zo min mogelijk moeten en niet alleen voor het gebruik van CSS Grid. 
 
@@ -70,6 +70,14 @@ Mezelf blijven uitdagen en continu feedback vragen aan medestudenten of docenten
 Gelijk feedback vragen voor ingeleverde bewijslast en dus niet vergeten!!!
 
 ***
+
+# Interessante dingen Code Review
+
+Tijdens het schrijven van issues voor medestudenten is het me opgevallen dat vele nog ```divs``` gebruiken in de plaats van sections daarnaast geven ze ook niet de belangrijke elementen altijd een class wat onduidelijk is voor een ander die de HTML zal lezen. Het gebruik van sections word denk ik vaak onderschat en moet een gewoonte worden voor ze want het gebruik van ```sections``` maakt de HTML semantisch en verbeterd de toegankelijkheid een beetje. 
+
+
+***
+
 
 <img width="1157" alt="Screenshot 2024-02-09 at 17 12 14" src="https://github.com/Jason2426/connect-your-tribe-profile-card/assets/143999883/250e0833-764d-4a79-84ae-3b9b84458dfb">
 
