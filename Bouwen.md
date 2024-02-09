@@ -251,5 +251,7 @@ Naast de animaties heb ik ook een techniek herhaald uit mijn vorige project gena
 
 * [Why use DVH over VH](https://blog.stackademic.com/exploring-css-units-unleashing-the-power-of-dvh-over-vh-1ff61b9c87ae)
 
+[JSON.parse()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
+
 
 
