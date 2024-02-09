@@ -13,6 +13,7 @@ Goed dat je al actief op zoek bent naar meer feedback.
 Ga de We <3 Web sessies bijhouden.
 Blijf nog steeds niet te lang hangen in Figma; ook met code kun je ontwerpen en testen. Ga designen in de browser. Op de dinsdagen kun je hierover meer kennis vergaren bij Sanne, dus ga daar ook langs.
 
+***
 
 # Endterm feedback 🔚 
 
@@ -28,6 +29,8 @@ Je weet je heel goed te verwoorden op veel vlakken, en je bent heel reflectief.
 Blijf jezelf uitdagen in de browser; je kunt veel meer dan je denkt.
 Wees trots op wat je doet; deel je werk en kennis maar :)
 
+***
+
 # Wat ik ermee ga doen het aankomende semester 🆕 
 
 Ik zal mezelf blijven uitdagen met nieuwe bouw technieken voor layouts, animations, etc en ik zal meer tijd blijven besteden aan het bouwen van de website in de plaats van het ontwerpen want ik merk dat ik steeds beter word in het bouwen van de websites. Kwa documentatie zal ik het zorgvuldig en zo duidelijk mogelijk proberen bij te houden. Verder zal ik proberen om nette en overzichtelijk HTML&CSS te schrijven.
@@ -35,6 +38,8 @@ Ik zal mezelf blijven uitdagen met nieuwe bouw technieken voor layouts, animatio
 Feedback blijven meenemen en gebruiken voor de volgende keren, DLC cyclus blijven gebruiken, goed blijven reflecteren op mezelf en mijn kennis proberen te delen met medestudenten. Dit zijn een paar doelen die ik stel voor het komende semester. 
 
 Wat ik het vorige semester ook niet elke keer op tijd heb gedaan is het vragen van feedback voor mijn ingeleverde bewijslast, dit moet ik dus op tijd doen. Bijvoorbeeld gelijk na het inleveren feedback vragen. 
+
+***
 
 # Feedback 2.4.3 👨‍💻 
 
@@ -54,9 +59,18 @@ Goed hoe je écht probeert Grid Layout te snappen! Tip voor Responsive Design: p
 
 Prima tempo ook, ga zo door!
 
-### Wat ik de volgende keer beter zal doen 📈 
+***
 
-Kijken of ik de volgende keren mijn documentatie nog beter en overzichtelijker zou kunnen maken aan de hand van de Wiki Opdracht uit de vorige sprint. Als ik weer een grid layout maak zo min mogelijk of eigenlijk geen vaste waardes geven aan elementen zodat alles in de browser zich dynamisch aanpast. Mezelf blijven uitdagen en continu feedback vragen aan medestudenten of docenten. 
+### Wat ik met de feedback zal doen (2.4.3)📈 
 
+In het aankomende semester zal ik gaan kijken hoe ik mijn iteratieve werkwijze duidelijk kan documenteren in mijn Wiki en eventueel het nog duidelijker maken van de rest van mijn documentatie. Daarnaast als ik weer een grid layout ga maken zo min mogelijk of eigenlijk geen vaste waardes geven aan elementen zodat alles in de browser zich dynamisch aanpast en ik niet oneindig breakpoints hoef toe te voegen. Het geven van vaste waardes aan elementen zou zo min mogelijk moeten en niet alleen voor het gebruik van CSS Grid. 
+
+Mezelf blijven uitdagen en continu feedback vragen aan medestudenten of docenten zodat ik niet te lang bij een deel blijf hangen en gerust verder kan werken. 
+
+Gelijk feedback vragen voor ingeleverde bewijslast en dus niet vergeten!!!
+
+***
+
+<img width="1157" alt="Screenshot 2024-02-09 at 17 12 14" src="https://github.com/Jason2426/connect-your-tribe-profile-card/assets/143999883/250e0833-764d-4a79-84ae-3b9b84458dfb">
 
 
