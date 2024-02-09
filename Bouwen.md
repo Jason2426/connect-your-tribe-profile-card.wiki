@@ -8,6 +8,9 @@
 
 * [Bronnen 🔗 ](https://github.com/Jason2426/connect-your-tribe-profile-card/wiki/Bouwen/_edit#bronnen-)
 
+***
+
+
 # Het oude visitekaartje overzetten naar Node
 
 Allereerst heb ik mijn CSS overgezet en in een mapje geplaatst genaamd 'styles' in de /public map. Daarnaast heb ik ook een images folder gemaakt in de /public map voor de foto's die ik heb gebruikt voor het vorige ontwerp. 
@@ -72,6 +75,8 @@ Als tweede heb ik mijn HTML opgesplitst in drie verschillende ejs files.
 </html>
 ```
 
+***
+
 ## Data ophalen met REST API
 
 ```js
@@ -83,6 +88,8 @@ De opgehaalde data weergeven op het visitekaartje.
       <h1 class="name"> <%= data.name %> <%=data.surname %></h1>
         <span><%= data.custom.age %></span>
 ```
+
+***
 
 ## Custom JSON toevoegen
 Van Cyd heb ik geleerd dat je ook custom Json kunt toevoegen voor de gegevens die nog niet bestaan in de API 
@@ -111,9 +118,14 @@ app.get('/', function (request, response) {
 })
 
 ```
+
+***
+
 # Het bouwen van het nieuwe visitekaartje 🆕 🆕 🆕 
 
 Voor het nieuwe visitekaartje wilde ik mezelf graag een beetje uitdagen door **flexbox** en **grid** te gebruiken, iets wat ik voorheen nog niet eerder heb gedaan en mij dus een goede uitdaging leek voor het ontwerp wat ik heb gemaakt. Daarnaast wil ik ook wat leuke animaties aan de teksten toevoegen anders ziet het er in mijn ogen te simpel uit, tijdens het vorige project heb ik een beetje kennis kunnen maken met CSS animations dus dit zal ik proberen toe te passen hier en daar.
+
+***
 
 ## Mobile first 📱 
 
@@ -142,7 +154,9 @@ Voor de mobiele versie heb ik **flexbox** gebruikt en voor de wat grotere scherm
 
 ```
 
-Dit is de grid css voor de desktop versie en het werkt gelukkig ook maar veel elementen staan toch niet goed als ik het scherm wat groter of kleiner maakte in de browser inspector, de oorzaak hiervan weet ik helaas niet. 
+Dit is de grid css voor de desktop versie en het werkt gelukkig ook maar veel elementen staan toch niet goed als ik het scherm wat groter of kleiner maakte in de browser inspector, de oorzaak hiervan weet ik niet en vond het niet handig om super veel breakpoints toe te voegen. 
+
+***
 
 ## Animations 🤖 
 
@@ -182,6 +196,8 @@ Omdat ik tijdens mijn vorig project kennis heb gemaakt met CSS animations dacht 
 }
 ```
 
+***
+
 ## Image Carousel
 Naast de animaties heb ik ook een techniek herhaald uit mijn vorige project genaamd Scroll Snapping voor mijn foto carousel. Ook had ik een carousel indicator willen toevoegen met Javascript of scroll driven animations (Hopelijk de volgende keer).
 
@@ -202,7 +218,8 @@ Naast de animaties heb ik ook een techniek herhaald uit mijn vorige project gena
 
 ```
 
- 
+***
+
 
 ## Bronnen 🔗 
 
