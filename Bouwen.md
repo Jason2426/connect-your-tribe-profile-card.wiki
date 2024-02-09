@@ -220,6 +220,28 @@ Naast de animaties heb ik ook een techniek herhaald uit mijn vorige project gena
 
 ***
 
+## Custom JSon 
+```js
+
+{
+"birthday": "06/02/2004", 
+"age" : "19",
+"oneLiner" : "Silence SvP",
+"quote" : "Only concious for today."
+
+}
+
+```
+
+```html 
+     <section class="oneliner">
+      <h2 class="oneliner-text">
+        <%= data.custom.oneLiner%>
+      </h2>
+    </section>
+```
+***
+
 
 ## Bronnen 🔗 
 
