@@ -27,3 +27,12 @@ Je weet je heel goed te verwoorden op veel vlakken, en je bent heel reflectief.
 
 Blijf jezelf uitdagen in de browser; je kunt veel meer dan je denkt.
 Wees trots op wat je doet; deel je werk en kennis maar :)
+
+# Wat ik ermee ga doen het aankomende semester 🆕 
+
+Ik zal mezelf blijven uitdagen met nieuwe bouw technieken voor layouts, animations, etc en ik zal meer tijd blijven besteden aan het bouwen van de website in de plaats van het ontwerpen want ik merk dat ik steeds beter word in het bouwen van de websites. Kwa documentatie zal ik het zorgvuldig en zo duidelijk mogelijk proberen bij te houden. Verder zal ik proberen om nette en overzichtelijk HTML&CSS te schrijven.
+
+Feedback blijven meenemen en gebruiken voor de volgende keren, goed blijven reflecteren op mezelf en mijn kennis proberen te delen met medestudenten. Dit zijn een paar doelen die ik stel voor het komende semester. 
+
+Wat ik het vorige semester ook niet elke keer op tijd heb gedaan is het vragen van feedback voor mijn ingeleverde bewijslast, dit moet ik dus op tijd doen. Bijvoorbeeld gelijk na het inleveren feedback vragen. 
+
