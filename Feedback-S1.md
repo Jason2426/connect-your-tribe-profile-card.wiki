@@ -36,3 +36,23 @@ Feedback blijven meenemen en gebruiken voor de volgende keren, DLC cyclus blijve
 
 Wat ik het vorige semester ook niet elke keer op tijd heb gedaan is het vragen van feedback voor mijn ingeleverde bewijslast, dit moet ik dus op tijd doen. Bijvoorbeeld gelijk na het inleveren feedback vragen. 
 
+# Feedback 2.4.3
+
+Connect Your Tribe - Profile Card: goede reflectie, en je houdt je voortgang ook bij op je Wiki. Kijk alleen wel nog eens naar de feedback op 1.3.3, over een nieuwe manier van documenteren.
+
+Qua code:
+
+Je gebruikt prima dynamische data en het custom field uit de API.
+
+Je gebruikt partials en includes om je HTML beter in te richten.
+
+De public map heb je ook onder de knie.
+
+Goed hoe je dit alles combineert met scroll-snap en nieuwe viewport units.
+
+Goed hoe je écht probeert Grid Layout te snappen! Tip voor Responsive Design: probeer geen vaste maten voor breedtes of hoogtes te gebruiken.
+
+Prima tempo ook, ga zo door!
+
+
+
