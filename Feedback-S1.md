@@ -54,5 +54,9 @@ Goed hoe je écht probeert Grid Layout te snappen! Tip voor Responsive Design: p
 
 Prima tempo ook, ga zo door!
 
+### Wat ik de volgende keer beter zal doen
+
+Kijken of ik de volgende keren mijn documentatie nog beter en overzichtelijker zou kunnen maken aan de hand van de Wiki Opdracht uit de vorige sprint. Als ik weer een grid layout maak zo min mogelijk of eigenlijk geen vaste waardes geven aan elementen zodat alles in de browser zich dynamisch aanpast. Mezelf blijven uitdagen en continu feedback vragen aan medestudenten of docenten. 
+
 
 
