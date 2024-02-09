@@ -85,9 +85,9 @@ let card=document.querySelector(".card"),theme;function handleMouse(e){theme=the
 
 ```
 
-Custom JSON voor het ophalen van een github link
+Custom JSON voor het ophalen van een github link van Lemuel
 ```js
-<li><a href="https://github.com/KaanKalmi"> <%= data.github_handle %> </a></li>
+<li><a href="https://github.com/lemuelmgsn"> <%= data.github_handle %> </a></li>
 ```
 
 ***
