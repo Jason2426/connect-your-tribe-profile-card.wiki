@@ -76,6 +76,15 @@ Gelijk feedback vragen voor ingeleverde bewijslast en dus niet vergeten!!!
 Tijdens het schrijven van issues voor medestudenten is het me opgevallen dat vele nog ```divs``` gebruiken in de plaats van sections daarnaast geven ze ook niet de belangrijke elementen altijd een class wat onduidelijk is voor een ander die de HTML zal lezen. Het gebruik van sections word denk ik vaak onderschat en moet een gewoonte worden voor ze want het gebruik van ```sections``` maakt de HTML semantisch en verbeterd de toegankelijkheid een beetje. 
 
 
+Interessante JS van Kaan voor het afspelen van een liedje als er ergens op word geklikt.
+
+```js 
+
+let card=document.querySelector(".card"),theme;function handleMouse(e){theme=theme||new Audio("images/themesong.mp3"),"mouseenter"===e.type?(theme.play(),console.log("Mouse enter!")):"mouseleave"===e.type&&(theme.pause(),console.log("Mouse leave!"))}card.addEventListener("click",function(){card.classList.toggle("container-flip")}),card.addEventListener("mouseenter",handleMouse),card.addEventListener("mouseleave",handleMouse);
+// defer op audio zodat de audio pas wordt geladen als de gebruiker op de kaart klikt, dit is beter voor de performance en ook heb k het in 1 lijn gezet omdat ik het moest minifyen voor lighthouse
+
+```
+
 ***
 
 
