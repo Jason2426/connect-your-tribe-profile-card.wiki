@@ -15,4 +15,3 @@
 ## [Testen 🧪 ](https://github.com/Jason2426/connect-your-tribe-profile-card/wiki/Testen)
 > Lees hier alles over de uitgevoerde testen voor dit project.
 
-## Reflectie?
